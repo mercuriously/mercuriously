@@ -40,7 +40,8 @@ $$\color{#707070}\huge \text{ sһᥱ}\color{#9c9c9c}\text{ / һᥱ}\color{#dbdbd
 $$ \color{#bababa}{ \huge \text{-₊✩‧₊˚౨ৎ˚₊✩‧₊-}} $$ 
 
 
- <p align =center><img width="1044" height="696" alt="image" src="https://github.com/user-attachments/assets/b8b068bb-858e-44a5-bee1-1e6265269bb4" />
+ <p align =center><img width="734" height="500" alt="OG Anunoby dunk" src="https://github.com/user-attachments/assets/18195ede-b094-4912-89f5-7a775b676f8a" />
+
 
 
 
