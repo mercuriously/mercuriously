@@ -77,5 +77,7 @@ $$\color{#707070}\huge \text{" 𝗍һᥱ}\color{#9c9c9c}\text{ ᥕ᥆rᥣძ}\co
 
 
 
+<img width="200" height="200" alt="Untitled4522_20261025193442" src="https://github.com/user-attachments/assets/09b88086-c827-46df-8149-0c64ac22de43" />
+
 
 
