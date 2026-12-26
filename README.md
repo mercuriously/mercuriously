@@ -40,7 +40,8 @@ $$\color{#707070}\huge \text{ sһᥱ}\color{#9c9c9c}\text{ / һᥱ}\color{#dbdbd
 $$ \color{#bababa}{ \huge \text{-₊✩‧₊˚౨ৎ˚₊✩‧₊-}} $$ 
 
 
- <p align =center><img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/25668a32-a014-4cd8-8310-d698fe42745d" />
+ <p align =center><img width="1200" height="646" alt="590416104_18545825773057648_1708837082693058710_n" src="https://github.com/user-attachments/assets/7647896b-f3cd-418a-a617-48de53f15557" />
+
 
 
 
