@@ -1,6 +1,6 @@
 ## ☆ 🗯 ☆ 
 
-<p align =center><picture><img width="150" height="190" alt="image" src="https://github.com/user-attachments/assets/9ecd5dbe-57fe-4d4b-988b-a28ab3ad7fda" />
+<p align =center><picture><img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/9ecd5dbe-57fe-4d4b-988b-a28ab3ad7fda" />
 
   
 <p align =center><picture><img width="736" height="162" alt="image" src="https://github.com/user-attachments/assets/5e404007-046c-4ef1-916a-aad573cd55eb" />
