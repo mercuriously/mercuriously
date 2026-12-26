@@ -81,4 +81,5 @@ $$\color{#707070}\huge \text{" 𝗍һᥱ}\color{#9c9c9c}\text{ ᥕ᥆rᥣძ}\co
 
 
 <img width="300" height="150" alt="Untitled4509_20261226141309" src="https://github.com/user-attachments/assets/4e4a611d-4cfb-418a-8099-84c540d310a2" />
+<img width="300" height="138" alt="Untitled4509_20261226141228" src="https://github.com/user-attachments/assets/bb8a793e-b7ed-47ab-ae1b-f9ba3296a30a" />
 
